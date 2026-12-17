@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Modern Marketing | modernmarketingmm.in - B2B & B2C Trading Partner</title>
+  <meta name="claude:search" content="Website for Modern Marketing, a B2B and B2C trading company in India. Visitors read about how it sources goods from suppliers, browse product categories, and send a buy or sell inquiry via WhatsApp or email. Dark and silver design with a Tamil, English, Malayalam and Hindi language switcher." />
+  <meta name="description" content="Modern Marketing (modernmarketingmm.in) - Trusted B2B & B2C Trading Partner connecting verified suppliers with bulk and retail buyers across India." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Tamil', 'Noto Sans Malayalam', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'sans-serif'],
+          },
+          colors: {
+            obsidian: { 950: '#0C0E12', 900: '#111317', 800: '#1A1D24', 700: '#252A34' },
+            silver: { 100: '#F4F6F8', 200: '#E2E7EC', 300: '#CBD5E1', 400: '#94A3B8' }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .bg-obsidian-grid {
+      background-color: #111317;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #111317; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    .lang-fade { transition: opacity 0.18s ease-in-out; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-obsidian-900 selection:text-white">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-obsidian-950 text-slate-300 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-1">
+        <a href="tel:+918675439043" class="hover:text-white transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+91 86754 39043</span>
+        </a>
+        <a href="tel:+916380720157" class="hover:text-white transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+91 63807 20157</span>
+        </a>
+        <a href="mailto:modernmarketing2020mm@gmail.com" class="hidden md:flex hover:text-white transition-colors items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>modernmarketing2020mm@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="relative" id="lang-dropdown">
+        <button type="button" id="lang-toggle" onclick="toggleLangMenu(event)" aria-haspopup="listbox" aria-expanded="false" aria-label="Language Switcher" class="flex items-center gap-2 bg-obsidian-800/90 hover:bg-obsidian-700 border border-white/10 rounded-full pl-3 pr-2.5 py-1.5 text-xs font-medium text-white transition-colors">
+          <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+          <span id="lang-current">தமிழ்</span>
+          <svg id="lang-chevron" class="w-3.5 h-3.5 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div id="lang-menu" role="listbox" class="hidden absolute right-0 mt-2 w-40 py-1.5 bg-obsidian-800 border border-white/10 rounded-xl shadow-2xl z-50">
+          <button type="button" role="option" onclick="setLanguage('ta'); closeLangMenu()" id="btn-lang-ta" data-label="தமிழ்" class="lang-btn block w-full text-left px-4 py-2 text-sm text-slate-300 hover:bg-white/10 hover:text-white transition-colors">தமிழ்</button>
+          <button type="button" role="option" onclick="setLanguage('en'); closeLangMenu()" id="btn-lang-en" data-label="English" class="lang-btn block w-full text-left px-4 py-2 text-sm text-slate-300 hover:bg-white/10 hover:text-white transition-colors">English</button>
+          <button type="button" role="option" onclick="setLanguage('ml'); closeLangMenu()" id="btn-lang-ml" data-label="മലയാളം" class="lang-btn block w-full text-left px-4 py-2 text-sm text-slate-300 hover:bg-white/10 hover:text-white transition-colors">മലയാളം</button>
+          <button type="button" role="option" onclick="setLanguage('hi'); closeLangMenu()" id="btn-lang-hi" data-label="हिन्दी" class="lang-btn block w-full text-left px-4 py-2 text-sm text-slate-300 hover:bg-white/10 hover:text-white transition-colors">हिन्दी</button>
+          <button type="button" role="option" onclick="setLanguage('kn'); closeLangMenu()" id="btn-lang-kn" data-label="ಕನ್ನಡ" class="lang-btn block w-full text-left px-4 py-2 text-sm text-slate-300 hover:bg-white/10 hover:text-white transition-colors">ಕನ್ನಡ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian-900/95 backdrop-blur-md border-b border-white/10 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-12 h-12 rounded-xl bg-obsidian-950 border border-white/15 flex items-center justify-center p-1.5 shadow-inner group-hover:border-white/35 transition-all">
+            <svg viewBox="0 0 200 200" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Modern Marketing Logo">
+              <polygon points="62,48 77,38 100,53 100,68" fill="#E2E8F0" />
+              <polygon points="138,48 123,38 100,53 100,68" fill="#FFFFFF" />
+              <polygon points="62,48 100,73 100,68 70,48" fill="#CBD5E1" />
+              <polygon points="138,48 100,73 100,68 130,48" fill="#F1F5F9" />
+              <polygon points="34,68 44,61 44,138 34,131" fill="#E2E8F0" />
+              <polygon points="44,61 52,67 52,143 44,138" fill="#FFFFFF" />
+              <polygon points="166,68 156,61 156,138 166,131" fill="#FFFFFF" />
+              <polygon points="156,61 148,67 148,143 156,138" fill="#CBD5E1" />
+              <polygon points="44,61 100,97 100,108 52,77" fill="#FFFFFF" />
+              <polygon points="52,77 100,108 100,115 52,84" fill="#CBD5E1" />
+              <polygon points="156,61 100,97 100,108 148,77" fill="#F1F5F9" />
+              <polygon points="148,77 100,108 100,115 148,84" fill="#94A3B8" />
+              <polygon points="66,105 75,111 75,163 66,157" fill="#CBD5E1" />
+              <polygon points="75,111 83,116 83,168 75,163" fill="#FFFFFF" />
+              <polygon points="134,105 125,111 125,163 134,157" fill="#FFFFFF" />
+              <polygon points="125,111 117,116 117,168 125,163" fill="#CBD5E1" />
+            </svg>
+          </div>
+          <div>
+            <span class="block text-lg sm:text-xl font-bold tracking-tight text-white leading-none" data-i18n="brandName">Modern Marketing</span>
+            <span class="block text-[11px] font-medium tracking-widest uppercase text-slate-400 mt-1">modernmarketingmm.in</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#home" class="hover:text-white transition-colors" data-i18n="navHome">முகப்பு</a>
+          <a href="#how-it-works" class="hover:text-white transition-colors" data-i18n="navHow">செயல்முறை</a>
+          <a href="#categories" class="hover:text-white transition-colors" data-i18n="navCategories">பொருட்கள்</a>
+          <a href="#benefits" class="hover:text-white transition-colors" data-i18n="navBenefits">சிறப்பம்சங்கள்</a>
+          <a href="#inquiry" class="hover:text-white transition-colors" data-i18n="navInquiry">வியாபார விசாரணை</a>
+          <a href="#contact" class="hover:text-white transition-colors" data-i18n="navContact">தொடர்புக்கு</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#inquiry" onclick="selectRole('buyer')" class="hidden sm:inline-flex items-center gap-2 bg-white text-obsidian-900 hover:bg-slate-200 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all shadow-sm">
+            <span data-i18n="navCta">தொடர்பு கொள்ள</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 focus:outline-none" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-800 border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#home" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navHome">முகப்பு</a>
+      <a href="#how-it-works" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navHow">செயல்முறை</a>
+      <a href="#categories" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navCategories">பொருட்கள்</a>
+      <a href="#benefits" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navBenefits">சிறப்பம்சங்கள்</a>
+      <a href="#inquiry" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navInquiry">வியாபார விசாரணை</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10" data-i18n="navContact">தொடர்புக்கு</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="bg-obsidian-grid text-white relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-slate-400/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-sky-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-slate-200">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span data-i18n="heroBadge">நம்பிக்கையான B2B & B2C டிரேடிங் தளம் • modernmarketingmm.in</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white" data-i18n="heroTitle">
+            உற்பத்தியாளர்களையும் வாங்குபவர்களையும் இணைக்கும் நம்பிக்கையான வர்த்தக பாலம்
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="heroSubtitle">
+            Modern Marketing நிறுவனத்தில், தரமான பொருட்களை நேரடியாக உற்பத்தியாளர்கள் மற்றும் சப்ளையர்களிடமிருந்து கொள்முதல் செய்து, மொத்த மற்றும் சில்லறை வாடிக்கையாளர்களுக்கு நியாயமான விலையில் வழங்குகிறோம்.
+          </p>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#inquiry" onclick="selectRole('buyer')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white text-obsidian-900 hover:bg-slate-200 font-bold px-6 py-4 rounded-2xl shadow-lg transition-all text-sm sm:text-base">
+              <svg class="w-5 h-5 text-obsidian-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+              <span data-i18n="heroBuyBtn">பொருட்கள் வாங்க (Buyers)</span>
+            </a>
+            <a href="#inquiry" onclick="selectRole('supplier')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-obsidian-800 hover:bg-obsidian-700 text-white border border-white/20 font-semibold px-6 py-4 rounded-2xl transition-all text-sm sm:text-base">
+              <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+              <span data-i18n="heroSellBtn">எங்களிடம் விற்க (Suppliers)</span>
+            </a>
+          </div>
+
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-white/10 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-white">100%</p>
+              <p class="text-xs sm:text-sm text-slate-400" data-i18n="stat1">தரச் சோதனை</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-white">B2B & B2C</p>
+              <p class="text-xs sm:text-sm text-slate-400" data-i18n="stat2">மொத்த & சில்லறை</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-white">24/7</p>
+              <p class="text-xs sm:text-sm text-slate-400" data-i18n="stat3">நேரடி தொடர்பு</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="w-full max-w-md bg-obsidian-800/80 backdrop-blur-md border border-white/15 rounded-3xl p-8 shadow-2xl text-center relative">
+            <div class="w-32 h-32 mx-auto rounded-2xl bg-obsidian-950 border border-white/15 p-4 shadow-xl flex items-center justify-center mb-6">
+              <svg viewBox="0 0 200 200" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="62,48 77,38 100,53 100,68" fill="#E2E8F0" />
+                <polygon points="138,48 123,38 100,53 100,68" fill="#FFFFFF" />
+                <polygon points="62,48 100,73 100,68 70,48" fill="#CBD5E1" />
+                <polygon points="138,48 100,73 100,68 130,48" fill="#F1F5F9" />
+                <polygon points="34,68 44,61 44,138 34,131" fill="#E2E8F0" />
+                <polygon points="44,61 52,67 52,143 44,138" fill="#FFFFFF" />
+                <polygon points="166,68 156,61 156,138 166,131" fill="#FFFFFF" />
+                <polygon points="156,61 148,67 148,143 156,138" fill="#CBD5E1" />
+                <polygon points="44,61 100,97 100,108 52,77" fill="#FFFFFF" />
+                <polygon points="52,77 100,108 100,115 52,84" fill="#CBD5E1" />
+                <polygon points="156,61 100,97 100,108 148,77" fill="#F1F5F9" />
+                <polygon points="148,77 100,108 100,115 148,84" fill="#94A3B8" />
+                <polygon points="66,105 75,111 75,163 66,157" fill="#CBD5E1" />
+                <polygon points="75,111 83,116 83,168 75,163" fill="#FFFFFF" />
+                <polygon points="134,105 125,111 125,163 134,157" fill="#FFFFFF" />
+                <polygon points="125,111 117,116 117,168 125,163" fill="#CBD5E1" />
+              </svg>
+            </div>
+
+            <h2 class="text-2xl font-bold text-white tracking-tight" data-i18n="brandName">Modern Marketing</h2>
+            <p class="text-xs uppercase tracking-widest text-slate-400 mt-1 mb-5">modernmarketingmm.in</p>
+
+            <div class="bg-obsidian-950/70 rounded-2xl p-4 border border-white/10 space-y-2.5 text-left text-sm">
+              <div class="flex items-center justify-between text-slate-300">
+                <span class="text-slate-400" data-i18n="cardDirectCall">நேரடி அழைப்பு:</span>
+                <a href="tel:+918675439043" class="font-semibold text-white hover:underline">+91 86754 39043</a>
+              </div>
+              <div class="flex items-center justify-between text-slate-300">
+                <span class="text-slate-400" data-i18n="cardAltCall">மாற்று எண்:</span>
+                <a href="tel:+916380720157" class="font-semibold text-white hover:underline">+91 63807 20157</a>
+              </div>
+              <div class="pt-2 border-t border-white/10">
+                <a href="https://wa.me/918675439043?text=Hello%20Modern%20Marketing,%20I%20would%20like%20to%20discuss%20a%20trading%20inquiry." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-4 rounded-xl transition-colors text-xs sm:text-sm">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  <span data-i18n="cardWhatsappBtn">வாட்ஸ்அப் மூலம் பேச (WhatsApp)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-slate-500" data-i18n="howTag">எங்கள் வர்த்தக செயல்முறை</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-obsidian-900" data-i18n="howTitle">Modern Marketing எவ்வாறு செயல்படுகிறது?</h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base" data-i18n="howDesc">உற்பத்தியாளர்களிடமிருந்து பொருட்களை வாங்கி, வாடிக்கையாளர்களுக்கு தடையின்றி வழங்கும் எங்களின் 3-படி வெளிப்படையான வர்த்தக முறை.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200/80 hover:border-obsidian-900/30 hover:shadow-xl transition-all relative">
+          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-white font-bold text-lg flex items-center justify-center mb-6 shadow-md">01</div>
+          <h3 class="text-xl font-bold text-obsidian-900 mb-3" data-i18n="step1Title">நேரடி கொள்முதல் & தரச் சோதனை</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="step1Desc">நம்பகமான விவசாயிகள், உற்பத்தியாளர்கள் மற்றும் மொத்த விற்பனையாளர்களிடமிருந்து தரமான பொருட்களை நேரடியாகத் தேர்வு செய்து கொள்முதல் செய்கிறோம்.</p>
+        </div>
+        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200/80 hover:border-obsidian-900/30 hover:shadow-xl transition-all relative">
+          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-white font-bold text-lg flex items-center justify-center mb-6 shadow-md">02</div>
+          <h3 class="text-xl font-bold text-obsidian-900 mb-3" data-i18n="step2Title">நியாயமான விலை நிர்ணயம்</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="step2Desc">இடைத்தரகர் சுரண்டல் இன்றி, விற்பனையாளருக்கு உரிய லாபமும் வாங்குபவருக்கு சந்தையை விட சிறந்த விலையும் கிடைக்கும் வகையில் வெளிப்படையாக செயல்படுகிறோம்.</p>
+        </div>
+        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200/80 hover:border-obsidian-900/30 hover:shadow-xl transition-all relative">
+          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 text-white font-bold text-lg flex items-center justify-center mb-6 shadow-md">03</div>
+          <h3 class="text-xl font-bold text-obsidian-900 mb-3" data-i18n="step3Title">விரைவான விநியோகம் (B2B & B2C)</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="step3Desc">நிறுவனங்கள், கடைகள் (B2B) மற்றும் தனிப்பட்ட வாடிக்கையாளர்களின் (B2C) தேவைக்கேற்ப குறித்த நேரத்தில் பாதுகாப்பாக பொருட்களை கொண்டு சேர்க்கிறோம்.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="py-16 sm:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-slate-500" data-i18n="catTag">வர்த்தக பிரிவுகள்</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-obsidian-900" data-i18n="catTitle">நாங்கள் கையாளும் பொருட்கள்</h2>
+        </div>
+        <p class="text-slate-600 text-sm sm:text-base max-w-xl" data-i18n="catDesc">உங்கள் தேவைக்கு ஏற்ப கீழ்க்காணும் பிரிவுகளில் பொருட்களை எங்களிடம் விற்கவோ அல்லது மொத்தமாக/சில்லறையாக வாங்கவோ முடியும்.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center mb-5 border border-amber-200/60">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-obsidian-900 mb-2" data-i18n="cat1Title">விவசாய & உணவுப் பொருட்கள்</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="cat1Desc">தானியங்கள், மசாலாப் பொருட்கள், சமையல் எண்ணெய், பருப்பு வகைகள் மற்றும் தரமான விளைபொருட்கள்.</p>
+          </div>
+          <a href="#inquiry" onclick="prefillCategory('Agricultural & Food Products')" class="mt-6 inline-flex items-center gap-1.5 text-xs font-bold text-obsidian-900 hover:underline">
+            <span data-i18n="catInquire">விசாரணை செய்ய</span><span>→</span>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 flex items-center justify-center mb-5 border border-sky-200/60">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-obsidian-900 mb-2" data-i18n="cat2Title">FMCG & அத்தியாவசியப் பொருட்கள்</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="cat2Desc">தினசரி வீட்டு உபயோகப் பொருட்கள், பேக்கேஜ் செய்யப்பட்ட உணவுகள் மற்றும் நுகர்வோர் பொருட்கள்.</p>
+          </div>
+          <a href="#inquiry" onclick="prefillCategory('FMCG & Daily Essentials')" class="mt-6 inline-flex items-center gap-1.5 text-xs font-bold text-obsidian-900 hover:underline">
+            <span data-i18n="catInquire">விசாரணை செய்ய</span><span>→</span>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-800 flex items-center justify-center mb-5 border border-slate-300/60">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-obsidian-900 mb-2" data-i18n="cat3Title">வணிக & தொழில்சார் பொருட்கள்</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="cat3Desc">பேக்கிங் பொருட்கள், மூலப்பொருட்கள், ஹார்ட்வேர் மற்றும் சிறு தொழில்களுக்கான உபகரணங்கள்.</p>
+          </div>
+          <a href="#inquiry" onclick="prefillCategory('Industrial & Commercial Supplies')" class="mt-6 inline-flex items-center gap-1.5 text-xs font-bold text-obsidian-900 hover:underline">
+            <span data-i18n="catInquire">விசாரணை செய்ய</span><span>→</span>
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-5 border border-emerald-200/60">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-obsidian-900 mb-2" data-i18n="cat4Title">பிரத்யேக மொத்த கொள்முதல்</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="cat4Desc">உங்களுக்குத் தேவையான எந்தவொரு குறிப்பிட்ட பொருளையும் உற்பத்தியாளர்களிடமிருந்து தேடிப் பெற்றுத் தருகிறோம்.</p>
+          </div>
+          <a href="#inquiry" onclick="prefillCategory('Custom Bulk Sourcing')" class="mt-6 inline-flex items-center gap-1.5 text-xs font-bold text-obsidian-900 hover:underline">
+            <span data-i18n="catInquire">விசாரணை செய்ய</span><span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-slate-500" data-i18n="benTag">ஏன் எங்களைத் தேர்ந்தெடுக்க வேண்டும்?</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-obsidian-900" data-i18n="benTitle">விற்பனையாளர்கள் & வாங்குபவர்களுக்கான நன்மைகள்</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-obsidian-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-full bg-white/10 text-xs font-semibold text-slate-200 mb-4" data-i18n="supBadge">உற்பத்தியாளர்கள் & சப்ளையர்களுக்கு</div>
+            <h3 class="text-2xl font-bold mb-4" data-i18n="supTitle">உங்கள் பொருட்களை எங்களிடம் எளிதாக விற்கலாம்</h3>
+            <ul class="space-y-3.5 text-sm sm:text-base text-slate-300">
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="supPoint1">தொடர்ச்சியான மொத்த ஆர்டர்கள் மற்றும் விரிவான சந்தை வாய்ப்பு.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="supPoint2">உரிய நேரத்தில் வெளிப்படையான பணப் பட்டுவாடா (Prompt Payments).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="supPoint3">சந்தைப்படுத்தல் கவலையின்றி உற்பத்தியில் மட்டும் கவனம் செலுத்தலாம்.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <a href="#inquiry" onclick="selectRole('supplier')" class="inline-flex items-center gap-2 bg-white text-obsidian-900 hover:bg-slate-200 font-bold text-sm px-5 py-3 rounded-xl transition-all">
+              <span data-i18n="supBtn">சப்ளையராக இணையுங்கள்</span><span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-slate-100 text-obsidian-900 rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-full bg-obsidian-900/10 text-xs font-semibold text-obsidian-900 mb-4" data-i18n="buyBadge">மொத்த & சில்லறை வாங்குபவர்களுக்கு</div>
+            <h3 class="text-2xl font-bold mb-4" data-i18n="buyTitle">சிறந்த விலையில் தரமான பொருட்களைப் பெறுங்கள்</h3>
+            <ul class="space-y-3.5 text-sm sm:text-base text-slate-700">
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-obsidian-900 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="buyPoint1">நேரடி கொள்முதல் மூலம் கிடைக்கும் போட்டித்தன்மை வாய்ந்த மொத்த விலை.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-obsidian-900 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="buyPoint2">ஒவ்வொரு பொருளுக்கும் முழுமையான தர உத்தரவாதம்.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-obsidian-900 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span data-i18n="buyPoint3">சிறிய ஆர்டர்கள் முதல் பெரிய மொத்த ஆர்டர்கள் வரை தடையற்ற விநியோகம்.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <a href="#inquiry" onclick="selectRole('buyer')" class="inline-flex items-center gap-2 bg-obsidian-900 text-white hover:bg-obsidian-800 font-bold text-sm px-5 py-3 rounded-xl transition-all">
+              <span data-i18n="buyBtn">விலைப் பட்டியல் கேளுங்கள்</span><span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INQUIRY -->
+  <section id="inquiry" class="py-16 sm:py-24 bg-obsidian-grid text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-slate-400" data-i18n="inqTag">நேரடி வர்த்தக விசாரணை</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-white" data-i18n="inqTitle">உங்கள் தேவையை எங்களிடம் தெரிவியுங்கள்</h2>
+        <p class="mt-3 text-slate-300 text-sm sm:text-base" data-i18n="inqDesc">நீங்கள் பொருள் வாங்க விரும்பினாலும் அல்லது விற்க விரும்பினாலும் கீழே உள்ள படிவத்தைப் பூர்த்தி செய்து நேரடியாக வாட்ஸ்அப் அல்லது மின்னஞ்சல் மூலம் அனுப்பலாம்.</p>
+      </div>
+
+      <div class="bg-obsidian-800/90 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <div class="grid grid-cols-2 gap-3 p-1.5 bg-obsidian-950 rounded-2xl border border-white/10 mb-8">
+          <button type="button" id="tab-buyer" onclick="selectRole('buyer')" class="py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-obsidian-900 shadow">
+            <span data-i18n="tabBuyer">நான் வாங்க விரும்புகிறேன் (Buyer)</span>
+          </button>
+          <button type="button" id="tab-supplier" onclick="selectRole('supplier')" class="py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white">
+            <span data-i18n="tabSupplier">நான் விற்க விரும்புகிறேன் (Supplier)</span>
+          </button>
+        </div>
+
+        <form id="trading-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+          <input type="hidden" id="role-input" value="buyer" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="name" class="block text-xs font-semibold text-slate-300 mb-2" data-i18n="lblName">உங்கள் பெயர் *</label>
+              <input type="text" id="name" required class="w-full bg-obsidian-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-white transition-colors" data-i18n-placeholder="phName" placeholder="உங்கள் முழு பெயரை உள்ளிடவும்" />
+            </div>
+            <div>
+              <label for="phone" class="block text-xs font-semibold text-slate-300 mb-2" data-i18n="lblPhone">தொலைபேசி / வாட்ஸ்அப் எண் *</label>
+              <input type="tel" id="phone" required class="w-full bg-obsidian-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-white transition-colors" data-i18n-placeholder="phPhone" placeholder="எ.கா: +91 98765 43210" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="company" class="block text-xs font-semibold text-slate-300 mb-2" data-i18n="lblCompany">நிறுவனம் / கடை பெயர் (விருப்பமிருப்பின்)</label>
+              <input type="text" id="company" class="w-full bg-obsidian-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-white transition-colors" data-i18n-placeholder="phCompany" placeholder="உங்கள் நிறுவனத்தின் பெயர்" />
+            </div>
+            <div>
+              <label for="category" class="block text-xs font-semibold text-slate-300 mb-2" data-i18n="lblCategory">பொருளின் பிரிவு *</label>
+              <select id="category" class="w-full bg-obsidian-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white transition-colors">
+                <option value="Agricultural & Food Products" data-i18n="optCat1">விவசாய & உணவுப் பொருட்கள்</option>
+                <option value="FMCG & Daily Essentials" data-i18n="optCat2">FMCG & அத்தியாவசியப் பொருட்கள்</option>
+                <option value="Industrial & Commercial Supplies" data-i18n="optCat3">வணிக & தொழில்சார் பொருட்கள்</option>
+                <option value="Custom Bulk Sourcing" data-i18n="optCat4">மற்றவை / பிரத்யேக பொருட்கள்</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="details" class="block text-xs font-semibold text-slate-300 mb-2" data-i18n="lblDetails">பொருளின் விவரம், அளவு & ஊர் *</label>
+            <textarea id="details" rows="3" required class="w-full bg-obsidian-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-white transition-colors" data-i18n-placeholder="phDetails" placeholder="என்ன பொருள் தேவை அல்லது விற்க உள்ளீர்கள், எவ்வளவு அளவு மற்றும் உங்கள் ஊர் விவரம்..."></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-4">
+            <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span data-i18n="btnWhatsappSubmit">வாட்ஸ்அப்பில் உடனே அனுப்புக</span>
+            </button>
+            <button type="button" onclick="sendViaEmail()" class="sm:w-auto bg-white text-obsidian-900 hover:bg-slate-200 font-bold py-3.5 px-6 rounded-xl transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span data-i18n="btnEmailSubmit">மின்னஞ்சல் மூலம் அனுப்புக</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="form-feedback" class="hidden mt-6 p-4 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-sm flex items-center justify-between gap-4">
+          <span id="form-feedback-text"></span>
+          <button type="button" onclick="document.getElementById('form-feedback').classList.add('hidden')" class="text-white font-bold px-2">✕</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-obsidian-950 text-slate-300 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-obsidian-900 border border-white/15 p-1.5 flex items-center justify-center">
+              <svg viewBox="0 0 200 200" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="62,48 77,38 100,53 100,68" fill="#E2E8F0" />
+                <polygon points="138,48 123,38 100,53 100,68" fill="#FFFFFF" />
+                <polygon points="62,48 100,73 100,68 70,48" fill="#CBD5E1" />
+                <polygon points="138,48 100,73 100,68 130,48" fill="#F1F5F9" />
+                <polygon points="34,68 44,61 44,138 34,131" fill="#E2E8F0" />
+                <polygon points="44,61 52,67 52,143 44,138" fill="#FFFFFF" />
+                <polygon points="166,68 156,61 156,138 166,131" fill="#FFFFFF" />
+                <polygon points="156,61 148,67 148,143 156,138" fill="#CBD5E1" />
+                <polygon points="44,61 100,97 100,108 52,77" fill="#FFFFFF" />
+                <polygon points="52,77 100,108 100,115 52,84" fill="#CBD5E1" />
+                <polygon points="156,61 100,97 100,108 148,77" fill="#F1F5F9" />
+                <polygon points="148,77 100,108 100,115 148,84" fill="#94A3B8" />
+                <polygon points="66,105 75,111 75,163 66,157" fill="#CBD5E1" />
+                <polygon points="75,111 83,116 83,168 75,163" fill="#FFFFFF" />
+                <polygon points="134,105 125,111 125,163 134,157" fill="#FFFFFF" />
+                <polygon points="125,111 117,116 117,168 125,163" fill="#CBD5E1" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white leading-none" data-i18n="brandName">Modern Marketing</h3>
+              <span class="text-xs text-slate-400">modernmarketingmm.in</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md" data-i18n="footerAbout">Modern Marketing என்பது நம்பகமான B2B மற்றும் B2C டிரேடிங் நிறுவனமாகும். உற்பத்தியாளர்களிடமிருந்து தரமான பொருட்களை நேரடியாக வாங்கி வாடிக்கையாளர்களுக்கு சிறந்த விலையில் வழங்குகிறோம்.</p>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white" data-i18n="footerLinksTitle">விரைவு இணைப்புகள்</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-white transition-colors" data-i18n="navHome">முகப்பு</a></li>
+            <li><a href="#how-it-works" class="hover:text-white transition-colors" data-i18n="navHow">செயல்முறை</a></li>
+            <li><a href="#categories" class="hover:text-white transition-colors" data-i18n="navCategories">பொருட்கள்</a></li>
+            <li><a href="#inquiry" class="hover:text-white transition-colors" data-i18n="navInquiry">வியாபார விசாரணை</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white" data-i18n="footerContactTitle">நேரடி தொடர்பு விவரங்கள்</h4>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-emerald-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400" data-i18n="phone1Label">தொலைபேசி எண் 1 (Call / WhatsApp)</p>
+                <a href="tel:+918675439043" class="font-semibold text-white hover:underline">+91 86754 39043</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-sky-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400" data-i18n="phone2Label">தொலைபேசி எண் 2 (Call / WhatsApp)</p>
+                <a href="tel:+916380720157" class="font-semibold text-white hover:underline">+91 63807 20157</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs text-slate-400" data-i18n="emailLabel">மின்னஞ்சல் (Email)</p>
+                <a href="mailto:modernmarketing2020mm@gmail.com" class="font-semibold text-white hover:underline break-all">modernmarketing2020mm@gmail.com</a>
+              </div>
+            </div>
+            <div id="gst-block" class="hidden flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.6-1a12 12 0 01-8.6 11 12 12 0 01-8.6-11A12 12 0 0012 3a12 12 0 008.6 3z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400" data-i18n="gstLabel">GST எண்</p>
+                <span id="gst-number" class="font-semibold text-white tracking-wide"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>© 2020 <span class="text-slate-300 font-medium">Modern Marketing</span> (modernmarketingmm.in). <span data-i18n="rights">அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</span></p>
+        <p>B2B & B2C Trading Solutions • India</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/918675439043?text=Hello%20Modern%20Marketing%20(modernmarketingmm.in),%20I%20want%20to%20connect%20for%20trading." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 rounded-full shadow-2xl border border-white/20 transition-transform hover:scale-105 flex items-center gap-2">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline text-xs font-bold pr-1">WhatsApp</span>
+  </a>
+
+  <script>
+    const translations = {
+      ta: {
+        langLabel: "மொழி:", brandName: "மாடர்ன் மார்க்கெட்டிங்", navHome: "முகப்பு", navHow: "செயல்முறை", navCategories: "பொருட்கள்", navBenefits: "சிறப்பம்சங்கள்", navInquiry: "வியாபார விசாரணை", navContact: "தொடர்புக்கு", navCta: "தொடர்பு கொள்ள",
+        heroBadge: "நம்பிக்கையான B2B & B2C டிரேடிங் தளம் • modernmarketingmm.in",
+        heroTitle: "உற்பத்தியாளர்களையும் வாங்குபவர்களையும் இணைக்கும் நம்பிக்கையான வர்த்தக பாலம்",
+        heroSubtitle: "Modern Marketing நிறுவனத்தில், தரமான பொருட்களை நேரடியாக உற்பத்தியாளர்கள் மற்றும் சப்ளையர்களிடமிருந்து கொள்முதல் செய்து, மொத்த மற்றும் சில்லறை வாடிக்கையாளர்களுக்கு நியாயமான விலையில் வழங்குகிறோம்.",
+        heroBuyBtn: "பொருட்கள் வாங்க (Buyers)", heroSellBtn: "எங்களிடம் விற்க (Suppliers)",
+        stat1: "தரச் சோதனை", stat2: "மொத்த & சில்லறை", stat3: "நேரடி தொடர்பு",
+        cardDirectCall: "நேரடி அழைப்பு:", cardAltCall: "மாற்று எண்:", cardWhatsappBtn: "வாட்ஸ்அப் மூலம் பேச (WhatsApp)",
+        howTag: "எங்கள் வர்த்தக செயல்முறை", howTitle: "Modern Marketing எவ்வாறு செயல்படுகிறது?",
+        howDesc: "உற்பத்தியாளர்களிடமிருந்து பொருட்களை வாங்கி, வாடிக்கையாளர்களுக்கு தடையின்றி வழங்கும் எங்களின் 3-படி வெளிப்படையான வர்த்தக முறை.",
+        step1Title: "நேரடி கொள்முதல் & தரச் சோதனை",
+        step1Desc: "நம்பகமான விவசாயிகள், உற்பத்தியாளர்கள் மற்றும் மொத்த விற்பனையாளர்களிடமிருந்து தரமான பொருட்களை நேரடியாகத் தேர்வு செய்து கொள்முதல் செய்கிறோம்.",
+        step2Title: "நியாயமான விலை நிர்ணயம்",
+        step2Desc: "இடைத்தரகர் சுரண்டல் இன்றி, விற்பனையாளருக்கு உரிய லாபமும் வாங்குபவருக்கு சந்தையை விட சிறந்த விலையும் கிடைக்கும் வகையில் வெளிப்படையாக செயல்படுகிறோம்.",
+        step3Title: "விரைவான விநியோகம் (B2B & B2C)",
+        step3Desc: "நிறுவனங்கள், கடைகள் (B2B) மற்றும் தனிப்பட்ட வாடிக்கையாளர்களின் (B2C) தேவைக்கேற்ப குறித்த நேரத்தில் பாதுகாப்பாக பொருட்களை கொண்டு சேர்க்கிறோம்.",
+        catTag: "வர்த்தக பிரிவுகள்", catTitle: "நாங்கள் கையாளும் பொருட்கள்",
+        catDesc: "உங்கள் தேவைக்கு ஏற்ப கீழ்க்காணும் பிரிவுகளில் பொருட்களை எங்களிடம் விற்கவோ அல்லது மொத்தமாக/சில்லறையாக வாங்கவோ முடியும்.",
+        cat1Title: "விவசாய & உணவுப் பொருட்கள்", cat1Desc: "தானியங்கள், மசாலாப் பொருட்கள், சமையல் எண்ணெய், பருப்பு வகைகள் மற்றும் தரமான விளைபொருட்கள்.",
+        cat2Title: "FMCG & அத்தியாவசியப் பொருட்கள்", cat2Desc: "தினசரி வீட்டு உபயோகப் பொருட்கள், பேக்கேஜ் செய்யப்பட்ட உணவுகள் மற்றும் நுகர்வோர் பொருட்கள்.",
+        cat3Title: "வணிக & தொழில்சார் பொருட்கள்", cat3Desc: "பேக்கிங் பொருட்கள், மூலப்பொருட்கள், ஹார்ட்வேர் மற்றும் சிறு தொழில்களுக்கான உபகரணங்கள்.",
+        cat4Title: "பிரத்யேக மொத்த கொள்முதல்", cat4Desc: "உங்களுக்குத் தேவையான எந்தவொரு குறிப்பிட்ட பொருளையும் உற்பத்தியாளர்களிடமிருந்து தேடிப் பெற்றுத் தருகிறோம்.",
+        catInquire: "விசாரணை செய்ய",
+        benTag: "ஏன் எங்களைத் தேர்ந்தெடுக்க வேண்டும்?", benTitle: "விற்பனையாளர்கள் & வாங்குபவர்களுக்கான நன்மைகள்",
+        supBadge: "உற்பத்தியாளர்கள் & சப்ளையர்களுக்கு", supTitle: "உங்கள் பொருட்களை எங்களிடம் எளிதாக விற்கலாம்",
+        supPoint1: "தொடர்ச்சியான மொத்த ஆர்டர்கள் மற்றும் விரிவான சந்தை வாய்ப்பு.",
+        supPoint2: "உரிய நேரத்தில் வெளிப்படையான பணப் பட்டுவாடா (Prompt Payments).",
+        supPoint3: "சந்தைப்படுத்தல் கவலையின்றி உற்பத்தியில் மட்டும் கவனம் செலுத்தலாம்.",
+        supBtn: "சப்ளையராக இணையுங்கள்",
+        buyBadge: "மொத்த & சில்லறை வாங்குபவர்களுக்கு", buyTitle: "சிறந்த விலையில் தரமான பொருட்களைப் பெறுங்கள்",
+        buyPoint1: "நேரடி கொள்முதல் மூலம் கிடைக்கும் போட்டித்தன்மை வாய்ந்த மொத்த விலை.",
+        buyPoint2: "ஒவ்வொரு பொருளுக்கும் முழுமையான தர உத்தரவாதம்.",
+        buyPoint3: "சிறிய ஆர்டர்கள் முதல் பெரிய மொத்த ஆர்டர்கள் வரை தடையற்ற விநியோகம்.",
+        buyBtn: "விலைப் பட்டியல் கேளுங்கள்",
+        inqTag: "நேரடி வர்த்தக விசாரணை", inqTitle: "உங்கள் தேவையை எங்களிடம் தெரிவியுங்கள்",
+        inqDesc: "நீங்கள் பொருள் வாங்க விரும்பினாலும் அல்லது விற்க விரும்பினாலும் கீழே உள்ள படிவத்தைப் பூர்த்தி செய்து நேரடியாக வாட்ஸ்அப் அல்லது மின்னஞ்சல் மூலம் அனுப்பலாம்.",
+        tabBuyer: "நான் வாங்க விரும்புகிறேன் (Buyer)", tabSupplier: "நான் விற்க விரும்புகிறேன் (Supplier)",
+        lblName: "உங்கள் பெயர் *", phName: "உங்கள் முழு பெயரை உள்ளிடவும்",
+        lblPhone: "தொலைபேசி / வாட்ஸ்அப் எண் *", phPhone: "எ.கா: +91 98765 43210",
+        lblCompany: "நிறுவனம் / கடை பெயர் (விருப்பமிருப்பின்)", phCompany: "உங்கள் நிறுவனத்தின் பெயர்",
+        lblCategory: "பொருளின் பிரிவு *",
+        optCat1: "விவசாய & உணவுப் பொருட்கள்", optCat2: "FMCG & அத்தியாவசியப் பொருட்கள்", optCat3: "வணிக & தொழில்சார் பொருட்கள்", optCat4: "மற்றவை / பிரத்யேக பொருட்கள்",
+        lblDetails: "பொருளின் விவரம், அளவு & ஊர் *",
+        phDetails: "என்ன பொருள் தேவை அல்லது விற்க உள்ளீர்கள், எவ்வளவு அளவு மற்றும் உங்கள் ஊர் விவரம்...",
+        btnWhatsappSubmit: "வாட்ஸ்அப்பில் உடனே அனுப்புக", btnEmailSubmit: "மின்னஞ்சல் மூலம் அனுப்புக",
+        footerAbout: "Modern Marketing என்பது நம்பகமான B2B மற்றும் B2C டிரேடிங் நிறுவனமாகும். உற்பத்தியாளர்களிடமிருந்து தரமான பொருட்களை நேரடியாக வாங்கி வாடிக்கையாளர்களுக்கு சிறந்த விலையில் வழங்குகிறோம்.",
+        footerLinksTitle: "விரைவு இணைப்புகள்", footerContactTitle: "நேரடி தொடர்பு விவரங்கள்",
+        phone1Label: "தொலைபேசி எண் 1 (Call / WhatsApp)", phone2Label: "தொலைபேசி எண் 2 (Call / WhatsApp)", emailLabel: "மின்னஞ்சல் (Email)",
+        rights: "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+        gstLabel: "GST எண்",
+        msgRedirecting: "உங்கள் விவரங்கள் வாட்ஸ்அப் மூலம் Modern Marketing-க்கு அனுப்பப்படுகிறது..."
+      },
+
+      en: {
+        langLabel: "Language:", brandName: "Modern Marketing", navHome: "Home", navHow: "How It Works", navCategories: "Categories", navBenefits: "Why Us", navInquiry: "Trade Inquiry", navContact: "Contact", navCta: "Get in Touch",
+        heroBadge: "Trusted B2B & B2C Trading Platform • modernmarketingmm.in",
+        heroTitle: "Connecting Reliable Suppliers Directly With Bulk & Retail Buyers",
+        heroSubtitle: "At Modern Marketing, we procure quality products directly from trusted producers and suppliers and deliver them to businesses and individual buyers at competitive, transparent prices.",
+        heroBuyBtn: "Buy From Us (Buyers)", heroSellBtn: "Sell To Us (Suppliers)",
+        stat1: "Quality Checked", stat2: "Bulk & Retail", stat3: "Direct Support",
+        cardDirectCall: "Primary Phone:", cardAltCall: "Alternate Phone:", cardWhatsappBtn: "Chat on WhatsApp",
+        howTag: "Our Trading Process", howTitle: "How Modern Marketing Works",
+        howDesc: "Our transparent 3-step trading model ensures seamless sourcing from producers and timely delivery to buyers.",
+        step1Title: "Direct Sourcing & Quality Check",
+        step1Desc: "We procure high-grade goods directly from verified farmers, manufacturers, and primary wholesalers after strict quality verification.",
+        step2Title: "Fair & Transparent Pricing",
+        step2Desc: "Eliminating unnecessary middlemen so suppliers receive fair value while buyers enjoy highly competitive wholesale and retail rates.",
+        step3Title: "Timely B2B & B2C Delivery",
+        step3Desc: "Reliable logistics and prompt fulfillment tailored for retail shops, corporate buyers (B2B), and individual customers (B2C).",
+        catTag: "Trading Sectors", catTitle: "Product Categories We Trade",
+        catDesc: "Partner with us to either supply your products or purchase in bulk and retail across multiple high-demand sectors.",
+        cat1Title: "Agricultural & Food Products", cat1Desc: "Grains, spices, pulses, edible oils, and fresh farm produce sourced directly from trusted growers.",
+        cat2Title: "FMCG & Daily Essentials", cat2Desc: "Packaged food items, household consumables, and everyday retail store essentials.",
+        cat3Title: "Industrial & Commercial Supplies", cat3Desc: "Packaging materials, raw inputs, hardware, and commercial supplies for growing businesses.",
+        cat4Title: "Custom Bulk Sourcing", cat4Desc: "On-demand procurement of specific goods tailored to your exact business or bulk quantity requirements.",
+        catInquire: "Inquire Now",
+        benTag: "Why Partner With Us", benTitle: "Built for Both Suppliers & Buyers",
+        supBadge: "For Manufacturers & Suppliers", supTitle: "Sell Your Products With Confidence",
+        supPoint1: "Consistent bulk purchase orders and expanded market reach.",
+        supPoint2: "Prompt, transparent payments with zero hidden delays.",
+        supPoint3: "Focus on production while we handle distribution and sales.",
+        supBtn: "Partner as a Supplier",
+        buyBadge: "For Wholesale & Retail Buyers", buyTitle: "Source Quality Goods at Best Rates",
+        buyPoint1: "Competitive pricing powered by direct-from-source procurement.",
+        buyPoint2: "Strict quality assurance on every single batch delivered.",
+        buyPoint3: "Flexible order volumes from small retail needs to full bulk loads.",
+        buyBtn: "Request Price Quote",
+        inqTag: "Direct Trade Inquiry", inqTitle: "Tell Us What You Want to Buy or Sell",
+        inqDesc: "Select your role below and send your product details directly to our trading desk via WhatsApp or Email.",
+        tabBuyer: "I Want to Buy (Buyer)", tabSupplier: "I Want to Sell (Supplier)",
+        lblName: "Your Full Name *", phName: "Enter your full name",
+        lblPhone: "Phone / WhatsApp Number *", phPhone: "e.g., +91 98765 43210",
+        lblCompany: "Company / Shop Name (Optional)", phCompany: "Enter your business name",
+        lblCategory: "Product Category *",
+        optCat1: "Agricultural & Food Products", optCat2: "FMCG & Daily Essentials", optCat3: "Industrial & Commercial Supplies", optCat4: "Custom Bulk Sourcing / Others",
+        lblDetails: "Product Details, Quantity & Location *",
+        phDetails: "Describe the items you want to buy or sell, required quantity, and your city...",
+        btnWhatsappSubmit: "Send Instantly via WhatsApp", btnEmailSubmit: "Send via Email",
+        footerAbout: "Modern Marketing (modernmarketingmm.in) is a dedicated B2B and B2C trading company bridging quality suppliers with bulk and retail buyers across India.",
+        footerLinksTitle: "Quick Links", footerContactTitle: "Direct Contact Details",
+        phone1Label: "Phone Number 1 (Call / WhatsApp)", phone2Label: "Phone Number 2 (Call / WhatsApp)", emailLabel: "Official Email",
+        rights: "All rights reserved.",
+        gstLabel: "GST Number",
+        msgRedirecting: "Opening WhatsApp to send your inquiry to Modern Marketing..."
+      },
+
+      ml: {
+        langLabel: "ഭാഷ:", brandName: "മോഡേൺ മാർക്കറ്റിംഗ്", navHome: "ഹോം", navHow: "പ്രവർത്തനരീതി", navCategories: "ഉൽപ്പന്നങ്ങൾ", navBenefits: "പ്രത്യേകതകൾ", navInquiry: "വ്യാപാര അന്വേഷണം", navContact: "ബന്ധപ്പെടുക", navCta: "ബന്ധപ്പെടുക",
+        heroBadge: "വിശ്വസ്തമായ B2B & B2C ട്രേഡിംഗ് പ്ലാറ്റ്‌ഫോം • modernmarketingmm.in",
+        heroTitle: "നിർമ്മാതാക്കളെയും ഉപഭോക്താക്കളെയും ബന്ധിപ്പിക്കുന്ന വിശ്വസ്ത വ്യാപാര പാലം",
+        heroSubtitle: "Modern Marketing-ൽ, ഗുണമേന്മയുള്ള ഉൽപ്പന്നങ്ങൾ നിർമ്മാതാക്കളിൽ നിന്നും വിതരണക്കാരിൽ നിന്നും നേരിട്ട് വാങ്ങി മൊത്തവ്യാപാര-ചില്ലറ ഉപഭോക്താക്കൾക്ക് മിതമായ നിരക്കിൽ നൽകുന്നു.",
+        heroBuyBtn: "ഉൽപ്പന്നങ്ങൾ വാങ്ങാൻ (Buyers)", heroSellBtn: "ഞങ്ങൾക്ക് വിൽക്കാൻ (Suppliers)",
+        stat1: "ഗുണനിലവാര പരിശോധന", stat2: "മൊത്ത & ചില്ലറ വ്യാപാരം", stat3: "നേരിട്ടുള്ള സേവനം",
+        cardDirectCall: "നേരിട്ടുള്ള ഫോൺ:", cardAltCall: "രണ്ടാമത്തെ നമ്പർ:", cardWhatsappBtn: "വാട്സ്ആപ്പിൽ ബന്ധപ്പെടുക",
+        howTag: "ഞങ്ങളുടെ വ്യാപാര രീതി", howTitle: "Modern Marketing എങ്ങനെ പ്രവർത്തിക്കുന്നു?",
+        howDesc: "ഉൽപ്പാദകരിൽ നിന്ന് സാധനങ്ങൾ വാങ്ങി ഉപഭോക്താക്കൾക്ക് കൃത്യസമയത്ത് എത്തിക്കുന്ന ഞങ്ങളുടെ സുതാര്യമായ 3-ഘട്ട വ്യാപാര രീതി.",
+        step1Title: "നേരിട്ടുള്ള സംഭരണവും ഗുണനിലവാര പരിശോധനയും",
+        step1Desc: "വിശ്വസ്തരായ കർഷകർ, നിർമ്മാതാക്കൾ, മൊത്തക്കച്ചവടക്കാർ എന്നിവരിൽ നിന്ന് മികച്ച ഉൽപ്പന്നങ്ങൾ നേരിട്ട് പരിശോധിച്ചു വാങ്ങുന്നു.",
+        step2Title: "ന്യായമായ വിലനിർണ്ണയം",
+        step2Desc: "ഇടനിലക്കാരില്ലാതെ വിൽപ്പനക്കാരന് അർഹമായ ലാഭവും വാങ്ങുന്നയാൾക്ക് വിപണിയിലെ മികച്ച നിരക്കും ഉറപ്പാക്കുന്നു.",
+        step3Title: "വേഗത്തിലുള്ള വിതരണം (B2B & B2C)",
+        step3Desc: "കടകൾ, സ്ഥാപനങ്ങൾ (B2B), വ്യക്തിഗത ഉപഭോക്താക്കൾ (B2C) എന്നിവർക്ക് കൃത്യസമയത്ത് സുരക്ഷിതമായി ഉൽപ്പന്നങ്ങൾ എത്തിക്കുന്നു.",
+        catTag: "വ്യാപാര വിഭാഗങ്ങൾ", catTitle: "ഞങ്ങൾ കൈകാര്യം ചെയ്യുന്ന ഉൽപ്പന്നങ്ങൾ",
+        catDesc: "താഴെ പറയുന്ന വിഭാഗങ്ങളിൽ നിങ്ങളുടെ ഉൽപ്പന്നങ്ങൾ ഞങ്ങൾക്ക് വിൽക്കാനോ മൊത്തമായും ചില്ലറയായും വാങ്ങാനോ സാധിക്കും.",
+        cat1Title: "കാർഷിക & ഭക്ഷ്യ ഉൽപ്പന്നങ്ങൾ", cat1Desc: "ധാന്യങ്ങൾ, സുഗന്ധവ്യഞ്ജനങ്ങൾ, ഭക്ഷ്യ എണ്ണകൾ, പയറുവർഗ്ഗങ്ങൾ, കാർഷിക വിഭവങ്ങൾ.",
+        cat2Title: "FMCG & നിത്യോപയോഗ സാധനങ്ങൾ", cat2Desc: "പായ്ക്ക് ചെയ്ത ഭക്ഷ്യവസ്തുക്കൾ, ഗാർഹിക ഉൽപ്പന്നങ്ങൾ, ദൈനംദിന അവശ്യസാധനങ്ങൾ.",
+        cat3Title: "വ്യാവസായിക & വാണിജ്യ ഉൽപ്പന്നങ്ങൾ", cat3Desc: "പാക്കിംഗ് മെറ്റീരിയലുകൾ, അസംസ്കൃത വസ്തുക്കൾ, ഹാർഡ്‌വെയർ, വാണിജ്യ സാമഗ്രികൾ.",
+        cat4Title: "പ്രത്യേക ബൾക്ക് സംഭരണം", cat4Desc: "നിങ്ങളുടെ ആവശ്യാനുസരണം ഏത് ഉൽപ്പന്നവും നിർമ്മാതാക്കളിൽ നിന്ന് നേരിട്ട് കണ്ടെത്തി നൽകുന്നു.",
+        catInquire: "അന്വേഷിക്കുക",
+        benTag: "എന്തുകൊണ്ട് ഞങ്ങളെ തിരഞ്ഞെടുക്കണം?", benTitle: "വിതരണക്കാർക്കും ഉപഭോക്താക്കൾക്കുമുള്ള നേട്ടങ്ങൾ",
+        supBadge: "നിർമ്മാതാക്കൾക്കും വിതരണക്കാർക്കും", supTitle: "നിങ്ങളുടെ ഉൽപ്പന്നങ്ങൾ ഞങ്ങൾക്ക് എളുപ്പത്തിൽ വിൽക്കാം",
+        supPoint1: "തുടർച്ചയായ മൊത്തവ്യാപാര ഓർഡറുകളും വിശാലമായ വിപണി സാധ്യതയും.",
+        supPoint2: "കൃത്യസമയത്തുള്ള സുതാര്യമായ പണമിടപാടുകൾ.",
+        supPoint3: "മാർക്കറ്റിംഗ് ആശങ്കകളില്ലാതെ ഉൽപ്പാദനത്തിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കാം.",
+        supBtn: "സപ്ലയറായി ചേരുക",
+        buyBadge: "മൊത്ത & ചില്ലറ ഉപഭോക്താക്കൾക്ക്", buyTitle: "മികച്ച നിരക്കിൽ ഗുണമേന്മയുള്ള ഉൽപ്പന്നങ്ങൾ നേടൂ",
+        buyPoint1: "നേരിട്ടുള്ള സംഭരണത്തിലൂടെ ലഭിക്കുന്ന മികച്ച മൊത്തവ്യാപാര നിരക്കുകൾ.",
+        buyPoint2: "ഓരോ ഉൽപ്പന്നത്തിനും പൂർണ്ണമായ ഗുണനിലവാര ഉറപ്പ്.",
+        buyPoint3: "ചെറിയ ഓർഡറുകൾ മുതൽ വലിയ ബൾക്ക് ഓർഡറുകൾ വരെ തടസ്സമില്ലാത്ത വിതരണം.",
+        buyBtn: "വിലവിവരം ചോദിക്കുക",
+        inqTag: "നേരിട്ടുള്ള വ്യാപാര അന്വേഷണം", inqTitle: "നിങ്ങളുടെ ആവശ്യം ഞങ്ങളെ അറിയിക്കുക",
+        inqDesc: "ഉൽപ്പന്നങ്ങൾ വാങ്ങാനോ വിൽക്കാനോ താഴെ കാണുന്ന ഫോം പൂരിപ്പിച്ച് വാട്സ്ആപ്പ് വഴിയോ ഇമെയിൽ വഴിയോ നേരിട്ട് അയക്കുക.",
+        tabBuyer: "എനിക്ക് വാങ്ങണം (Buyer)", tabSupplier: "എനിക്ക് വിൽക്കണം (Supplier)",
+        lblName: "നിങ്ങളുടെ പേര് *", phName: "നിങ്ങളുടെ മുഴുവൻ പേര് നൽകുക",
+        lblPhone: "ഫോൺ / വാട്സ്ആപ്പ് നമ്പർ *", phPhone: "ഉദാ: +91 98765 43210",
+        lblCompany: "സ്ഥാപനം / കടയുടെ പേര് (നിർബന്ധമില്ല)", phCompany: "നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ പേര്",
+        lblCategory: "ഉൽപ്പന്ന വിഭാഗം *",
+        optCat1: "കാർഷിക & ഭക്ഷ്യ ഉൽപ്പന്നങ്ങൾ", optCat2: "FMCG & നിത്യോപയോഗ സാധനങ്ങൾ", optCat3: "വ്യാവസായിക & വാണിജ്യ ഉൽപ്പന്നങ്ങൾ", optCat4: "മറ്റുള്ളവ / പ്രത്യേക ഉൽപ്പന്നങ്ങൾ",
+        lblDetails: "ഉൽപ്പന്ന വിവരങ്ങൾ, അളവ് & സ്ഥലം *",
+        phDetails: "വാങ്ങാനോ വിൽക്കാനോ ഉദ്ദേശിക്കുന്ന ഉൽപ്പന്നം, അളവ്, നിങ്ങളുടെ സ്ഥലം എന്നിവ രേഖപ്പെടുത്തുക...",
+        btnWhatsappSubmit: "വാട്സ്ആപ്പിൽ ഉടൻ അയക്കുക", btnEmailSubmit: "ഇമെയിൽ വഴി അയക്കുക",
+        footerAbout: "Modern Marketing (modernmarketingmm.in) വിശ്വസ്തമായ ഒരു B2B & B2C ട്രേഡിംഗ് സ്ഥാപനമാണ്. ഗുണമേന്മയുള്ള ഉൽപ്പന്നങ്ങൾ നിർമ്മാതാക്കളിൽ നിന്ന് നേരിട്ട് ഉപഭോക്താക്കളിലേക്ക് എത്തിക്കുന്നു.",
+        footerLinksTitle: "പ്രധാന ലിങ്കുകൾ", footerContactTitle: "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ",
+        phone1Label: "ഫോൺ നമ്പർ 1 (Call / WhatsApp)", phone2Label: "ഫോൺ നമ്പർ 2 (Call / WhatsApp)", emailLabel: "ഇമെയിൽ (Email)",
+        rights: "എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.",
+        gstLabel: "ജിഎസ്ടി നമ്പർ",
+        msgRedirecting: "നിങ്ങളുടെ വിവരങ്ങൾ വാട്സ്ആപ്പ് വഴി Modern Marketing-ലേക്ക് അയക്കുന്നു..."
+      },
+
+      hi: {
+        langLabel: "भाषा:", brandName: "मॉडर्न मार्केटिंग", navHome: "होम", navHow: "कार्यप्रणाली", navCategories: "उत्पाद श्रेणियाँ", navBenefits: "विशेषताएँ", navInquiry: "व्यापार पूछताछ", navContact: "संपर्क करें", navCta: "संपर्क करें",
+        heroBadge: "विश्वसनीय B2B और B2C ट्रेडिंग प्लेटफॉर्म • modernmarketingmm.in",
+        heroTitle: "निर्माताओं और खरीदारों को जोड़ने वाला एक विश्वसनीय व्यापार सेतु",
+        heroSubtitle: "Modern Marketing में हम सीधे उत्पादकों और सप्लायर्स से गुणवत्तापूर्ण सामान खरीदते हैं और थोक (B2B) व खुदरा (B2C) ग्राहकों को उचित और पारदर्शी दामों पर उपलब्ध कराते हैं।",
+        heroBuyBtn: "सामान खरीदें (Buyers)", heroSellBtn: "हमें बेचें (Suppliers)",
+        stat1: "गुणवत्ता जाँच", stat2: "थोक और खुदरा", stat3: "सीधा संपर्क",
+        cardDirectCall: "सीधा कॉल करें:", cardAltCall: "वैकल्पिक नंबर:", cardWhatsappBtn: "व्हाट्सएप पर बात करें",
+        howTag: "हमारी व्यापार प्रक्रिया", howTitle: "Modern Marketing कैसे काम करता है?",
+        howDesc: "उत्पादकों से सामान खरीदकर खरीदारों तक समय पर पहुँचाने की हमारी 3-चरणीय पारदर्शी ट्रेडिंग प्रणाली।",
+        step1Title: "सीधी खरीद और गुणवत्ता जाँच",
+        step1Desc: "हम विश्वसनीय किसानों, निर्माताओं और थोक विक्रेताओं से सख्त गुणवत्ता जाँच के बाद सीधे उत्पाद खरीदते हैं।",
+        step2Title: "उचित और पारदर्शी मूल्य निर्धारण",
+        step2Desc: "बिना अनावश्यक बिचौलियों के, ताकि विक्रेता को सही मुनाफा मिले और खरीदार को बाजार से बेहतर दाम प्राप्त हों।",
+        step3Title: "समय पर डिलीवरी (B2B और B2C)",
+        step3Desc: "दुकानों, कंपनियों (B2B) और व्यक्तिगत ग्राहकों (B2C) की आवश्यकता अनुसार समय पर सुरक्षित डिलीवरी सुनिश्चित करते हैं।",
+        catTag: "व्यापार श्रेणियाँ", catTitle: "हमारे प्रमुख उत्पाद क्षेत्र",
+        catDesc: "आप नीचे दी गई श्रेणियों में अपने उत्पाद हमें बेच सकते हैं या थोक व खुदरा मात्रा में खरीद सकते हैं।",
+        cat1Title: "कृषि और खाद्य उत्पाद", cat1Desc: "अनाज, मसाले, दालें, खाद्य तेल और सीधे किसानों से प्राप्त गुणवत्तापूर्ण कृषि उत्पाद।",
+        cat2Title: "FMCG और दैनिक उपयोग की वस्तुएं", cat2Desc: "पैकेज्ड फूड, घरेलू सामान और रोजमर्रा की आवश्यक खुदरा वस्तुएं।",
+        cat3Title: "औद्योगिक और व्यावसायिक आपूर्ति", cat3Desc: "पैकेजिंग सामग्री, कच्चा माल, हार्डवेयर और व्यवसायों के लिए आवश्यक उपकरण।",
+        cat4Title: "कस्टम थोक खरीद (Bulk Sourcing)", cat4Desc: "आपकी विशेष आवश्यकता के अनुसार किसी भी उत्पाद को सीधे निर्माताओं से मंगवाकर उपलब्ध कराते हैं।",
+        catInquire: "पूछताछ करें",
+        benTag: "हमें क्यों चुनें?", benTitle: "विक्रेताओं और खरीदारों दोनों के लिए लाभ",
+        supBadge: "निर्माताओं और सप्लायर्स के लिए", supTitle: "अपने उत्पाद हमें आसानी से बेचें",
+        supPoint1: "नियमित थोक ऑर्डर और बड़े बाजार तक सीधी पहुँच।",
+        supPoint2: "समय पर और पूरी तरह पारदर्शी भुगतान (Prompt Payments)।",
+        supPoint3: "मार्केटिंग की चिंता छोड़कर केवल अपने उत्पादन पर ध्यान दें।",
+        supBtn: "सप्लायर के रूप में जुड़ें",
+        buyBadge: "थोक और खुदरा खरीदारों के लिए", buyTitle: "सर्वोत्तम दामों पर गुणवत्तापूर्ण सामान पाएं",
+        buyPoint1: "सीधी खरीद के कारण बाजार से बेहतर और प्रतिस्पर्धी थोक दरें।",
+        buyPoint2: "हर उत्पाद और हर बैच पर पूर्ण गुणवत्ता की गारंटी।",
+        buyPoint3: "छोटे खुदरा ऑर्डर से लेकर बड़े थोक ऑर्डर तक निर्बाध आपूर्ति।",
+        buyBtn: "मूल्य सूची मांगें",
+        inqTag: "सीधी व्यापार पूछताछ", inqTitle: "अपनी खरीद या बिक्री की आवश्यकता बताएं",
+        inqDesc: "नीचे अपनी भूमिका चुनें और उत्पाद का विवरण भरकर सीधे व्हाट्सएप या ईमेल के माध्यम से हमें भेजें।",
+        tabBuyer: "मुझे खरीदना है (Buyer)", tabSupplier: "मुझे बेचना है (Supplier)",
+        lblName: "आपका पूरा नाम *", phName: "अपना पूरा नाम दर्ज करें",
+        lblPhone: "फोन / व्हाट्सएप नंबर *", phPhone: "उदा: +91 98765 43210",
+        lblCompany: "कंपनी / दुकान का नाम (वैकल्पिक)", phCompany: "अपनी कंपनी या दुकान का नाम",
+        lblCategory: "उत्पाद श्रेणी *",
+        optCat1: "कृषि और खाद्य उत्पाद", optCat2: "FMCG और दैनिक उपयोग की वस्तुएं", optCat3: "औद्योगिक और व्यावसायिक आपूर्ति", optCat4: "अन्य / कस्टम थोक खरीद",
+        lblDetails: "उत्पाद का विवरण, मात्रा और शहर *",
+        phDetails: "आप क्या खरीदना या बेचना चाहते हैं, कितनी मात्रा चाहिए और आपका शहर...",
+        btnWhatsappSubmit: "व्हाट्सएप पर तुरंत भेजें", btnEmailSubmit: "ईमेल के माध्यम से भेजें",
+        footerAbout: "Modern Marketing (modernmarketingmm.in) एक विश्वसनीय B2B और B2C ट्रेडिंग कंपनी है जो गुणवत्तापूर्ण सप्लायर्स को थोक और खुदरा खरीदारों से जोड़ती है।",
+        footerLinksTitle: "त्वरित लिंक", footerContactTitle: "सीधा संपर्क विवरण",
+        phone1Label: "फोन नंबर 1 (Call / WhatsApp)", phone2Label: "फोन नंबर 2 (Call / WhatsApp)", emailLabel: "आधिकारिक ईमेल (Email)",
+        rights: "सर्वाधिकार सुरक्षित।",
+        gstLabel: "जीएसटी नंबर",
+        msgRedirecting: "आपकी जानकारी व्हाट्सएप के माध्यम से Modern Marketing को भेजी जा रही है..."
+      },
+      kn: {
+        langLabel: "ಭಾಷೆ:", brandName: "ಮಾಡರ್ನ್ ಮಾರ್ಕೆಟಿಂಗ್", navHome: "ಮುಖಪುಟ", navHow: "ಕಾರ್ಯವಿಧಾನ", navCategories: "ಉತ್ಪನ್ನಗಳು", navBenefits: "ವಿಶೇಷತೆಗಳು", navInquiry: "ವ್ಯಾಪಾರ ವಿಚಾರಣೆ", navContact: "ಸಂಪರ್ಕಿಸಿ", navCta: "ಸಂಪರ್ಕಿಸಿ",
+        heroBadge: "ವಿಶ್ವಾಸಾರ್ಹ B2B & B2C ಟ್ರೇಡಿಂಗ್ ವೇದಿಕೆ • modernmarketingmm.in",
+        heroTitle: "ವಿಶ್ವಾಸಾರ್ಹ ಪೂರೈಕೆದಾರರನ್ನು ಸಗಟು ಮತ್ತು ಚಿಲ್ಲರೆ ಖರೀದಿದಾರರೊಂದಿಗೆ ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸುತ್ತೇವೆ",
+        heroSubtitle: "Modern Marketing ನಲ್ಲಿ ನಾವು ವಿಶ್ವಾಸಾರ್ಹ ಉತ್ಪಾದಕರು ಮತ್ತು ಪೂರೈಕೆದಾರರಿಂದ ಗುಣಮಟ್ಟದ ಉತ್ಪನ್ನಗಳನ್ನು ನೇರವಾಗಿ ಖರೀದಿಸಿ, ವ್ಯವಹಾರಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಗ್ರಾಹಕರಿಗೆ ಸ್ಪರ್ಧಾತ್ಮಕ ಮತ್ತು ಪಾರದರ್ಶಕ ಬೆಲೆಯಲ್ಲಿ ಒದಗಿಸುತ್ತೇವೆ.",
+        heroBuyBtn: "ನಮ್ಮಿಂದ ಖರೀದಿಸಿ (ಖರೀದಿದಾರರು)", heroSellBtn: "ನಮಗೆ ಮಾರಾಟ ಮಾಡಿ (ಪೂರೈಕೆದಾರರು)",
+        stat1: "ಗುಣಮಟ್ಟ ಪರಿಶೀಲನೆ", stat2: "ಸಗಟು & ಚಿಲ್ಲರೆ", stat3: "ನೇರ ಬೆಂಬಲ",
+        cardDirectCall: "ಮುಖ್ಯ ಫೋನ್:", cardAltCall: "ಪರ್ಯಾಯ ಫೋನ್:", cardWhatsappBtn: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಚಾಟ್ ಮಾಡಿ",
+        howTag: "ನಮ್ಮ ವ್ಯಾಪಾರ ಪ್ರಕ್ರಿಯೆ", howTitle: "Modern Marketing ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+        howDesc: "ನಮ್ಮ ಪಾರದರ್ಶಕ 3 ಹಂತದ ವ್ಯಾಪಾರ ಮಾದರಿಯು ಉತ್ಪಾದಕರಿಂದ ಸುಗಮ ಖರೀದಿ ಮತ್ತು ಖರೀದಿದಾರರಿಗೆ ಸಕಾಲಿಕ ವಿತರಣೆಯನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.",
+        step1Title: "ನೇರ ಖರೀದಿ & ಗುಣಮಟ್ಟ ಪರಿಶೀಲನೆ",
+        step1Desc: "ಕಟ್ಟುನಿಟ್ಟಾದ ಗುಣಮಟ್ಟ ಪರಿಶೀಲನೆಯ ನಂತರ ಪರಿಶೀಲಿತ ರೈತರು, ತಯಾರಕರು ಮತ್ತು ಪ್ರಾಥಮಿಕ ಸಗಟು ವ್ಯಾಪಾರಿಗಳಿಂದ ಉತ್ತಮ ದರ್ಜೆಯ ಸರಕುಗಳನ್ನು ನೇರವಾಗಿ ಖರೀದಿಸುತ್ತೇವೆ.",
+        step2Title: "ನ್ಯಾಯಯುತ & ಪಾರದರ್ಶಕ ಬೆಲೆ",
+        step2Desc: "ಅನಗತ್ಯ ಮಧ್ಯವರ್ತಿಗಳನ್ನು ತೆಗೆದುಹಾಕುವುದರಿಂದ ಪೂರೈಕೆದಾರರಿಗೆ ನ್ಯಾಯಯುತ ಮೌಲ್ಯ ಸಿಗುತ್ತದೆ ಮತ್ತು ಖರೀದಿದಾರರಿಗೆ ಸ್ಪರ್ಧಾತ್ಮಕ ಸಗಟು ಹಾಗೂ ಚಿಲ್ಲರೆ ದರಗಳು ಲಭಿಸುತ್ತವೆ.",
+        step3Title: "ಸಕಾಲಿಕ B2B & B2C ವಿತರಣೆ",
+        step3Desc: "ಚಿಲ್ಲರೆ ಅಂಗಡಿಗಳು, ಕಾರ್ಪೊರೇಟ್ ಖರೀದಿದಾರರು (B2B) ಮತ್ತು ವೈಯಕ್ತಿಕ ಗ್ರಾಹಕರಿಗೆ (B2C) ವಿಶ್ವಾಸಾರ್ಹ ಲಾಜಿಸ್ಟಿಕ್ಸ್ ಮತ್ತು ತ್ವರಿತ ಪೂರೈಕೆ.",
+        catTag: "ವ್ಯಾಪಾರ ವಿಭಾಗಗಳು", catTitle: "ನಾವು ವ್ಯಾಪಾರ ಮಾಡುವ ಉತ್ಪನ್ನ ವರ್ಗಗಳು",
+        catDesc: "ಹೆಚ್ಚು ಬೇಡಿಕೆಯ ಹಲವು ವಿಭಾಗಗಳಲ್ಲಿ ನಿಮ್ಮ ಉತ್ಪನ್ನಗಳನ್ನು ಪೂರೈಸಲು ಅಥವಾ ಸಗಟು ಮತ್ತು ಚಿಲ್ಲರೆಯಾಗಿ ಖರೀದಿಸಲು ನಮ್ಮೊಂದಿಗೆ ಕೈಜೋಡಿಸಿ.",
+        cat1Title: "ಕೃಷಿ & ಆಹಾರ ಉತ್ಪನ್ನಗಳು", cat1Desc: "ವಿಶ್ವಾಸಾರ್ಹ ಬೆಳೆಗಾರರಿಂದ ನೇರವಾಗಿ ಪಡೆದ ಧಾನ್ಯಗಳು, ಮಸಾಲೆಗಳು, ಬೇಳೆಕಾಳುಗಳು, ಖಾದ್ಯ ತೈಲಗಳು ಮತ್ತು ತಾಜಾ ಕೃಷಿ ಉತ್ಪನ್ನಗಳು.",
+        cat2Title: "FMCG & ದೈನಂದಿನ ಅಗತ್ಯಗಳು", cat2Desc: "ಪ್ಯಾಕ್ ಮಾಡಿದ ಆಹಾರ ಪದಾರ್ಥಗಳು, ಗೃಹ ಬಳಕೆಯ ವಸ್ತುಗಳು ಮತ್ತು ಚಿಲ್ಲರೆ ಅಂಗಡಿಗಳ ದೈನಂದಿನ ಅಗತ್ಯ ವಸ್ತುಗಳು.",
+        cat3Title: "ಕೈಗಾರಿಕಾ & ವಾಣಿಜ್ಯ ಸರಬರಾಜುಗಳು", cat3Desc: "ಬೆಳೆಯುತ್ತಿರುವ ವ್ಯವಹಾರಗಳಿಗೆ ಪ್ಯಾಕೇಜಿಂಗ್ ಸಾಮಗ್ರಿಗಳು, ಕಚ್ಚಾ ವಸ್ತುಗಳು, ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ವಾಣಿಜ್ಯ ಸರಬರಾಜುಗಳು.",
+        cat4Title: "ಕಸ್ಟಮ್ ಸಗಟು ಖರೀದಿ", cat4Desc: "ನಿಮ್ಮ ವ್ಯವಹಾರ ಅಥವಾ ಸಗಟು ಪ್ರಮಾಣದ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ನಿರ್ದಿಷ್ಟ ಸರಕುಗಳ ಬೇಡಿಕೆಯ ಮೇರೆಗೆ ಖರೀದಿ.",
+        catInquire: "ಈಗ ವಿಚಾರಿಸಿ",
+        benTag: "ನಮ್ಮೊಂದಿಗೆ ಏಕೆ ಪಾಲುದಾರರಾಗಬೇಕು", benTitle: "ಪೂರೈಕೆದಾರರು ಮತ್ತು ಖರೀದಿದಾರರಿಬ್ಬರಿಗೂ ರೂಪಿಸಲಾಗಿದೆ",
+        supBadge: "ತಯಾರಕರು & ಪೂರೈಕೆದಾರರಿಗಾಗಿ", supTitle: "ವಿಶ್ವಾಸದಿಂದ ನಿಮ್ಮ ಉತ್ಪನ್ನಗಳನ್ನು ಮಾರಾಟ ಮಾಡಿ",
+        supPoint1: "ನಿರಂತರ ಸಗಟು ಖರೀದಿ ಆರ್ಡರ್‌ಗಳು ಮತ್ತು ವಿಸ್ತೃತ ಮಾರುಕಟ್ಟೆ ವ್ಯಾಪ್ತಿ.",
+        supPoint2: "ಯಾವುದೇ ಗುಪ್ತ ವಿಳಂಬವಿಲ್ಲದೆ ತ್ವರಿತ ಮತ್ತು ಪಾರದರ್ಶಕ ಪಾವತಿ.",
+        supPoint3: "ನೀವು ಉತ್ಪಾದನೆಯ ಮೇಲೆ ಗಮನ ಹರಿಸಿ, ವಿತರಣೆ ಮತ್ತು ಮಾರಾಟವನ್ನು ನಾವು ನೋಡಿಕೊಳ್ಳುತ್ತೇವೆ.",
+        supBtn: "ಪೂರೈಕೆದಾರರಾಗಿ ಪಾಲುದಾರರಾಗಿ",
+        buyBadge: "ಸಗಟು & ಚಿಲ್ಲರೆ ಖರೀದಿದಾರರಿಗಾಗಿ", buyTitle: "ಉತ್ತಮ ದರದಲ್ಲಿ ಗುಣಮಟ್ಟದ ಸರಕುಗಳನ್ನು ಪಡೆಯಿರಿ",
+        buyPoint1: "ಮೂಲದಿಂದ ನೇರ ಖರೀದಿಯಿಂದ ಸ್ಪರ್ಧಾತ್ಮಕ ಬೆಲೆ.",
+        buyPoint2: "ಪೂರೈಸುವ ಪ್ರತಿಯೊಂದು ಬ್ಯಾಚ್‌ಗೂ ಕಟ್ಟುನಿಟ್ಟಾದ ಗುಣಮಟ್ಟದ ಭರವಸೆ.",
+        buyPoint3: "ಸಣ್ಣ ಚಿಲ್ಲರೆ ಅಗತ್ಯದಿಂದ ಪೂರ್ಣ ಸಗಟು ಲೋಡ್‌ವರೆಗೆ ಹೊಂದಿಕೊಳ್ಳುವ ಆರ್ಡರ್ ಪ್ರಮಾಣ.",
+        buyBtn: "ಬೆಲೆ ಕೊಟೇಶನ್ ಕೇಳಿ",
+        inqTag: "ನೇರ ವ್ಯಾಪಾರ ವಿಚಾರಣೆ", inqTitle: "ನೀವು ಏನನ್ನು ಖರೀದಿಸಲು ಅಥವಾ ಮಾರಾಟ ಮಾಡಲು ಬಯಸುತ್ತೀರಿ ಎಂದು ತಿಳಿಸಿ",
+        inqDesc: "ಕೆಳಗೆ ನಿಮ್ಮ ಪಾತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಉತ್ಪನ್ನ ವಿವರಗಳನ್ನು ವಾಟ್ಸಾಪ್ ಅಥವಾ ಇಮೇಲ್ ಮೂಲಕ ನೇರವಾಗಿ ನಮ್ಮ ಟ್ರೇಡಿಂಗ್ ಡೆಸ್ಕ್‌ಗೆ ಕಳುಹಿಸಿ.",
+        tabBuyer: "ನಾನು ಖರೀದಿಸಲು ಬಯಸುತ್ತೇನೆ (ಖರೀದಿದಾರ)", tabSupplier: "ನಾನು ಮಾರಾಟ ಮಾಡಲು ಬಯಸುತ್ತೇನೆ (ಪೂರೈಕೆದಾರ)",
+        lblName: "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು *", phName: "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+        lblPhone: "ಫೋನ್ / ವಾಟ್ಸಾಪ್ ಸಂಖ್ಯೆ *", phPhone: "ಉದಾ., +91 98765 43210",
+        lblCompany: "ಕಂಪನಿ / ಅಂಗಡಿಯ ಹೆಸರು (ಐಚ್ಛಿಕ)", phCompany: "ನಿಮ್ಮ ವ್ಯಾಪಾರದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+        lblCategory: "ಉತ್ಪನ್ನ ವರ್ಗ *",
+        optCat1: "ಕೃಷಿ & ಆಹಾರ ಉತ್ಪನ್ನಗಳು", optCat2: "FMCG & ದೈನಂದಿನ ಅಗತ್ಯಗಳು", optCat3: "ಕೈಗಾರಿಕಾ & ವಾಣಿಜ್ಯ ಸರಬರಾಜುಗಳು", optCat4: "ಕಸ್ಟಮ್ ಸಗಟು ಖರೀದಿ / ಇತರೆ",
+        lblDetails: "ಉತ್ಪನ್ನ ವಿವರಗಳು, ಪ್ರಮಾಣ & ಸ್ಥಳ *",
+        phDetails: "ನೀವು ಖರೀದಿಸಲು ಅಥವಾ ಮಾರಾಟ ಮಾಡಲು ಬಯಸುವ ವಸ್ತುಗಳು, ಬೇಕಾದ ಪ್ರಮಾಣ ಮತ್ತು ನಿಮ್ಮ ಊರನ್ನು ವಿವರಿಸಿ...",
+        btnWhatsappSubmit: "ವಾಟ್ಸಾಪ್ ಮೂಲಕ ತಕ್ಷಣ ಕಳುಹಿಸಿ", btnEmailSubmit: "ಇಮೇಲ್ ಮೂಲಕ ಕಳುಹಿಸಿ",
+        footerAbout: "Modern Marketing (modernmarketingmm.in) ಒಂದು ವಿಶ್ವಾಸಾರ್ಹ B2B ಮತ್ತು B2C ಟ್ರೇಡಿಂಗ್ ಸಂಸ್ಥೆಯಾಗಿದ್ದು, ಗುಣಮಟ್ಟದ ಪೂರೈಕೆದಾರರನ್ನು ದೇಶಾದ್ಯಂತ ಸಗಟು ಮತ್ತು ಚಿಲ್ಲರೆ ಖರೀದಿದಾರರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
+        footerLinksTitle: "ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು", footerContactTitle: "ನೇರ ಸಂಪರ್ಕ ವಿವರಗಳು",
+        phone1Label: "ಫೋನ್ ಸಂಖ್ಯೆ 1 (Call / WhatsApp)", phone2Label: "ಫೋನ್ ಸಂಖ್ಯೆ 2 (Call / WhatsApp)", emailLabel: "ಅಧಿಕೃತ ಇಮೇಲ್",
+        rights: "ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+        gstLabel: "ಜಿಎಸ್‌ಟಿ ಸಂಖ್ಯೆ",
+        msgRedirecting: "ನಿಮ್ಮ ವಿಚಾರಣೆಯನ್ನು Modern Marketing ಗೆ ಕಳುಹಿಸಲು ವಾಟ್ಸಾಪ್ ತೆರೆಯಲಾಗುತ್ತಿದೆ..."
+      }
+    };
+
+    // ====== உங்கள் GST எண்ணை இங்கே இடவும் (Put your GST number here) ======
+    const GST_NUMBER = "33FUHPP2129B1ZY";
+
+    function toggleLangMenu(e) {
+      e.stopPropagation();
+      const menu = document.getElementById('lang-menu');
+      const open = menu.classList.toggle('hidden') === false;
+      document.getElementById('lang-toggle').setAttribute('aria-expanded', open);
+      document.getElementById('lang-chevron').style.transform = open ? 'rotate(180deg)' : '';
+    }
+    function closeLangMenu() {
+      document.getElementById('lang-menu').classList.add('hidden');
+      document.getElementById('lang-toggle').setAttribute('aria-expanded', 'false');
+      document.getElementById('lang-chevron').style.transform = '';
+    }
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('lang-dropdown').contains(e.target)) closeLangMenu();
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLangMenu(); });
+
+    (function showGst() {
+      if (!GST_NUMBER.trim()) return;
+      document.getElementById('gst-number').textContent = GST_NUMBER.trim();
+      document.getElementById('gst-block').classList.remove('hidden');
+    })();
+
+    let currentLang = 'ta';
+
+    function setLanguage(lang) {
+      if (!translations[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('bg-white/10', 'text-white', 'font-semibold');
+        btn.classList.add('text-slate-300');
+      });
+      const activeBtn = document.getElementById(`btn-lang-${lang}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-slate-300');
+        activeBtn.classList.add('bg-white/10', 'text-white', 'font-semibold');
+        const cur = document.getElementById('lang-current');
+        if (cur) cur.textContent = activeBtn.getAttribute('data-label');
+      }
+
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) el.setAttribute('placeholder', dict[key]);
+      });
+    }
+
+    function selectRole(role) {
+      const roleInput = document.getElementById('role-input');
+      const tabBuyer = document.getElementById('tab-buyer');
+      const tabSupplier = document.getElementById('tab-supplier');
+      roleInput.value = role;
+
+      if (role === 'buyer') {
+        tabBuyer.classList.add('bg-white', 'text-obsidian-900', 'shadow');
+        tabBuyer.classList.remove('text-slate-300', 'hover:text-white');
+        tabSupplier.classList.remove('bg-white', 'text-obsidian-900', 'shadow');
+        tabSupplier.classList.add('text-slate-300', 'hover:text-white');
+      } else {
+        tabSupplier.classList.add('bg-white', 'text-obsidian-900', 'shadow');
+        tabSupplier.classList.remove('text-slate-300', 'hover:text-white');
+        tabBuyer.classList.remove('bg-white', 'text-obsidian-900', 'shadow');
+        tabBuyer.classList.add('text-slate-300', 'hover:text-white');
+      }
+    }
+
+    function prefillCategory(catValue) {
+      const catSelect = document.getElementById('category');
+      if (catSelect) catSelect.value = catValue;
+    }
+
+    function getInquirySummary() {
+      const role = document.getElementById('role-input').value === 'buyer' ? 'BUYER (Want to Buy)' : 'SUPPLIER (Want to Sell)';
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const company = document.getElementById('company').value.trim() || 'N/A';
+      const category = document.getElementById('category').value;
+      const details = document.getElementById('details').value.trim();
+
+      return `*Modern Marketing (modernmarketingmm.in) - New Trade Inquiry*\n` +
+             `----------------------------------\n` +
+             `*Type:* ${role}\n` +
+             `*Name:* ${name}\n` +
+             `*Phone:* ${phone}\n` +
+             `*Company/Shop:* ${company}\n` +
+             `*Category:* ${category}\n` +
+             `*Details:* ${details}`;
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const message = getInquirySummary();
+      const whatsappUrl = `https://wa.me/918675439043?text=${encodeURIComponent(message)}`;
+
+      const feedbackBox = document.getElementById('form-feedback');
+      const feedbackText = document.getElementById('form-feedback-text');
+      feedbackText.textContent = translations[currentLang].msgRedirecting;
+      feedbackBox.classList.remove('hidden');
+
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendViaEmail() {
+      const form = document.getElementById('trading-form');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      const role = document.getElementById('role-input').value === 'buyer' ? 'Buyer Inquiry' : 'Supplier Inquiry';
+      const name = document.getElementById('name').value.trim();
+      const subject = `Modern Marketing - ${role} from ${name}`;
+      const body = getInquirySummary().replace(/\*/g, '');
+      window.location.href = `mailto:modernmarketing2020mm@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+    function closeMobileMenu() { mobileMenu.classList.add('hidden'); }
+
+    window.addEventListener('DOMContentLoaded', () => { setLanguage('ta'); });
+  </script>
+</body>
+</html>
